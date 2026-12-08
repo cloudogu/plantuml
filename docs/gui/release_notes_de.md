@@ -2,7 +2,7 @@
 
 Im Folgenden finden Sie die Release Notes für das PlantUML-Dogu. 
 
-Technische Details zu einem Release finden Sie im zugehörigen [Changelog](https://docs.cloudogu.com/de/docs/dogus/plantuml/CHANGELOG/).
+Technische Details zu einem Release finden Sie im zugehörigen [Changelog](https://docs.cloudogu.com/de/ecosystem/operations-manual/dogus/plantuml/changelog).
 
 ## [Unreleased]
 
