@@ -7,7 +7,7 @@
     "cypress": "16.2.0",
     "cypress-fs": "^0.2.8",
     "esbuild": "^0.28.2",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "scripts": {
     "updateTests": "mkdir -p cypress/e2e/dogu_integration_test_lib && cp -r node_modules/@cloudogu/dogu-integration-test-library/lib/integration/* cypress/e2e/dogu_integration_test_lib"
